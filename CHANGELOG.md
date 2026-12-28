@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 1.3.6 2026-12-27
+
+### Changed
+- Reorder and document script loaders in `index.html`.
+- Move the `listMITs()` loading call from the `<body>` tag to `main.js`.
+- Rename `delTask()` to `deleteTask`.
+
+### Removed
+- Use `crypto.randomUUID()` instead of `chance.js`, which requires a whole file.
+
 ## 1.3.5 2026-12-15
 
 ### Added
