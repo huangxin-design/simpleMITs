@@ -4,10 +4,12 @@
 // Waits for the document to load before doing things.
 if (document.readyState === "loading") {
 	document.addEventListener("DOMContentLoaded", () => {
+		listMITs();
 		addEventListeners();
 		focusAddTaskInput();
 	});
 } else {
+	listMITs();
 	addEventListeners();
 	focusAddTaskInput();
 }
