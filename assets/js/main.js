@@ -213,7 +213,7 @@ function saveTask(event) {
 	if (!taskDesc) return;
 	let mits = fetchMITs();
 	let newTask = {
-		id: chance.guid(),
+		id: crypto.randomUUID(),
 		date: new Date(),
 		description: taskDesc,
 		completed: false

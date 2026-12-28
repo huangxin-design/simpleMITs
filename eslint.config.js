@@ -20,8 +20,8 @@ export default [
 				URLSearchParams: 'readonly',
 				Event: 'readonly',
 				clearTimeout: 'readonly',
+				crypto: 'readonly',
 				// Third-party libraries loaded via script tags
-				chance: 'readonly',
 				$: 'readonly',
 				// App globals defined in other script files
 				// (add per-file /* global X */ comments for cross-file references)
