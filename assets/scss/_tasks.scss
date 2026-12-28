@@ -237,8 +237,11 @@ body.dragging-task {
 	font-size: $size-20;
 	padding: $size-10;
 	
-	&:has(.task-description:focus) {
+	&:has(.task-description:focus-visible) {
 		background-color: $gray-wash-lightest;
+		outline: $focus-outline;
+		outline-offset: inset;
+		z-index: 1;
 		
 		.task-description {
 			display: inline-block;

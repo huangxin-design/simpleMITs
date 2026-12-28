@@ -9,6 +9,9 @@ All notable changes to this project will be documented in this file. The format 
 - Move the `listMITs()` loading call from the `<body>` tag to `main.js`.
 - Rename `delTask()` to `deleteTask`.
 
+### Fixed
+- The task description shows an outline when focused.
+
 ### Removed
 - Use `crypto.randomUUID()` instead of `chance.js`, which requires a whole file.
 
