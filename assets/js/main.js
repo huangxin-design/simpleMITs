@@ -1,4 +1,4 @@
-/* exported changeStatus, delTask, clearCompleted, clearAll */
+/* exported changeStatus, deleteTask, clearCompleted, clearAll */
 /* global closeModal, addDragHandlers, loadTasks, saveTasks, clearTasks */
 
 // Waits for the document to load before doing things.
@@ -87,7 +87,7 @@ function listMITs(preserveFocus = true) {
 			<div class="task-description-col">
 				<span id="task-${id}-desc" class="task-description" contenteditable="plaintext-only" tabindex="0"></span>${taskAge}
 			</div>        
-			<button class="task-delete" onclick="delTask('${id}')">
+			<button class="task-delete" onclick="deleteTask('${id}')">
 				<span class="screen-reader-text">Delete task ${i + 1}</span>
 			</button>
 		`;
@@ -296,7 +296,7 @@ function updateDescription(task, taskDescText) {
 	* 
 	* @param {string} id The task's `id` attribute.
 	*/
-function delTask(id) {
+function deleteTask(id) {
 	let /** @type {Array} */ mits = fetchMITs();
 	for (let i = 0; i < mits.length; i++) {
 		if (mits[i].id == id) mits.splice(i, 1);
