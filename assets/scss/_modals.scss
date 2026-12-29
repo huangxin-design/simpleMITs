@@ -13,6 +13,7 @@ body {
 	font-size: $size-20;
 	max-width: calc($breakpoint-sm - $size-20);
 	max-height: calc(100% - $size-20);
+	overflow: visible;
 	padding: 0;
 
 	@media (max-width: $breakpoint-sm) {

@@ -1,8 +1,8 @@
 @use 'variables' as *;
 
+button:focus-visible,
 :focus-visible {
 	outline: $focus-outline;
-	outline-offset: inset;
 	z-index: 1;
 }
 

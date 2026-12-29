@@ -240,7 +240,6 @@ body.dragging-task {
 	&:has(.task-description:focus-visible) {
 		background-color: $gray-wash-lightest;
 		outline: $focus-outline;
-		outline-offset: inset;
 		z-index: 1;
 		
 		.task-description {

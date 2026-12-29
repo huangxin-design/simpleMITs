@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 1.3.7 2026-12-29
+
+### Fixed
+- Focus indicator on modal buttons was obscured.
+- Focus indicator on buttons was overridden by `normalize.scss`.
+
+
 ## 1.3.6 2026-12-27
 
 ### Changed
