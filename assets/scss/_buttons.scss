@@ -221,6 +221,10 @@ button:disabled {
 .sync-form {
 	button[type="submit"] {
 		&::before {
+			background-image: $icon-send-black;
+		}
+
+		&:hover::before {
 			background-image: $icon-send-white;
 		}
 	}
